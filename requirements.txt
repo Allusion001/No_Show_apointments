@@ -5,9 +5,10 @@
 \paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
 
-\f0\fs22 \cf2 \CocoaLigature0 joblib                    1.6.0\
-numpy                     2.4.6\
-pandas                    3.1.0\
-scikit-learn              1.9.1\
-streamlit                 1.67.0\
-xgboost                   3.2.0}
+\f0\fs22 \cf2 \CocoaLigature0 
+joblib                 
+numpy                     
+pandas                 
+scikit-learn              
+streamlit                 
+xgboost                   
